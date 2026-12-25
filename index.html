@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Shreyaan Nath's systems atlas: engineering intelligence, desktop tools, security research, local-first agents, and evidence-backed experiments." />
+  <meta name="theme-color" content="#07120f" />
+  <meta property="og:title" content="Shreyaan Nath — Systems Atlas" />
+  <meta property="og:description" content="A navigable map of engineered systems, research, demos, and evidence." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shreynath.github.io/" />
+  <title>Shreyaan Nath — Systems Atlas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the atlas</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Shreyaan Nath, back to top">
+      <span class="brand-mark" aria-hidden="true">SN</span>
+      <span>systems atlas</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <a href="#systems">Systems</a>
+      <a href="#field-notes">Field notes</a>
+      <a href="#index">Index</a>
+      <a class="nav-cta" href="https://github.com/shreynath">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Shreyaan Nath / systems engineer in progress</p>
+        <h1 id="hero-title">I build wide.<br /><em>I verify narrowly.</em></h1>
+        <p class="lede">Engineering intelligence, desktop tools, security research, local-first agents, and data products—connected by a preference for explicit architecture and evidence that can be inspected.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#systems">Enter the atlas</a>
+          <a class="button button-quiet" href="https://github.com/shreynath?tab=repositories">Browse source <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="signal-panel" aria-label="Live GitHub signals">
+        <div class="signal-head">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>PUBLIC SIGNAL</span>
+          <span class="signal-time" id="signal-status">checking</span>
+        </div>
+        <dl>
+          <div><dt>public repositories</dt><dd id="repo-count">10</dd></div>
+          <div><dt>current frontier</dt><dd>verified systems</dd></div>
+          <div><dt>latest push</dt><dd id="latest-push">loading</dd></div>
+        </dl>
+        <div class="signal-trace" aria-hidden="true">
+          <svg viewBox="0 0 520 112" preserveAspectRatio="none">
+            <path class="trace-grid" d="M0 28H520M0 56H520M0 84H520M104 0V112M208 0V112M312 0V112M416 0V112" />
+            <path class="trace" d="M0 82L38 82L54 50L73 91L99 72L139 72L155 31L174 80L220 80L238 61L270 61L287 22L307 88L344 88L362 48L391 69L432 69L450 37L468 82L520 82" />
+          </svg>
+        </div>
+        <p class="signal-note">The numbers are live. The claims below link to their source.</p>
+      </div>
+    </section>
+
+    <section class="principle-strip" aria-label="Working method">
+      <span>01 / intent</span><i aria-hidden="true"></i>
+      <span>02 / architecture</span><i aria-hidden="true"></i>
+      <span>03 / implementation</span><i aria-hidden="true"></i>
+      <span>04 / evidence</span><i aria-hidden="true"></i>
+      <span>05 / honest boundary</span>
+    </section>
+
+    <section class="section" id="systems" aria-labelledby="systems-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Selected systems / direct routes</p>
+          <h2 id="systems-title">The work, mapped by purpose.</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter systems">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button class="filter" type="button" data-filter="intelligence" aria-pressed="false">Intelligence</button>
+          <button class="filter" type="button" data-filter="tools" aria-pressed="false">Tools</button>
+          <button class="filter" type="button" data-filter="data" aria-pressed="false">Data</button>
+        </div>
+      </div>
+
+      <div class="project-grid">
+        <article class="project project-featured" data-category="research">
+          <div class="project-topline"><span>REVERSE / 01</span><span>research prototype</span></div>
+          <h3>YaraDec</h3>
+          <p>A compiler-aware research decompiler for a documented subset of serialized YARA 4.5.8 arenas, with deterministic recovery and scoped verification.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>YARA</li><li>Static analysis</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/shreynath/YaraDec">Repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/YaraDec/blob/main/docs/PAPER_DRAFT.md">Paper</a>
+            <a href="https://github.com/shreynath/YaraDec/blob/main/docs/LIMITATIONS.md">Limits</a>
+          </div>
+          <div class="project-glyph glyph-reverse" aria-hidden="true"><span></span><span></span><span></span></div>
+        </article>
+
+        <article class="project" data-category="intelligence">
+          <div class="project-topline"><span>REASON / 02</span><span>semantic kernel</span></div>
+          <h3>JARVIS 2.0</h3>
+          <p>Natural-language engineering intent becomes a validated design graph, with model maturity tied to explicit evidence campaigns.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Optimization</li><li>Engineering</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/shreynath/JARVIS2">Repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/JARVIS2/blob/main/ARCHITECTURE.md">Architecture</a>
+            <a href="https://github.com/shreynath/JARVIS2/blob/main/docs/torque_m4_evidence.md">Evidence</a>
+          </div>
+          <div class="project-glyph glyph-reason" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        </article>
+
+        <article class="project" data-category="tools">
+          <div class="project-topline"><span>MAKE / 03</span><span>alpha</span></div>
+          <h3>MyDesk</h3>
+          <p>Standalone open-source desktop applications for engineering workflows, beginning with a tested C++/Qt 2D CAD vertical slice.</p>
+          <ul class="tags" aria-label="Technologies"><li>C++20</li><li>Qt 6</li><li>CAD</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/shreynath/mydesk">Repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/mydesk/blob/main/docs/FEATURE_MATRIX.md">Feature matrix</a>
+            <a href="https://github.com/shreynath/mydesk/blob/main/products/catalog.yaml">Catalog</a>
+          </div>
+          <div class="project-glyph glyph-make" aria-hidden="true"><span></span><span></span><span></span></div>
+        </article>
+
+        <article class="project" data-category="intelligence tools">
+          <div class="project-topline"><span>SPEAK / 04</span><span>local first</span></div>
+          <h3>Ultron Voice</h3>
+          <p>A cognitive voice assistant with embedded voice cloning, evidence-gated learning, and bounded public-web research.</p>
+          <ul class="tags" aria-label="Technologies"><li>FastAPI</li><li>Next.js</li><li>MLX</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/shreynath/ultron">Repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/ultron/blob/main/docs/VOICE_ENGINE.md">Voice engine</a>
+            <a href="https://github.com/shreynath/ultron/blob/main/docs/BRAIN_RESEARCH.md">Research model</a>
+          </div>
+          <div class="project-glyph glyph-speak" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </article>
+
+        <article class="project project-wide" data-category="data intelligence">
+          <div class="project-topline"><span>DECIDE / 05</span><span>datathon system</span></div>
+          <h3>Pit Boss</h3>
+          <p>Forecasting, short-deck poker, and evidence-first casino operations in one multi-track build. The dashboard refuses answers its case file cannot support.</p>
+          <ul class="tags" aria-label="Technologies"><li>Python</li><li>Decision support</li><li>Forecasting</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/shreynath/TamuDatathonF26">Repository <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/TamuDatathonF26/blob/main/docs/COMPETITIONS.md">Competition map</a>
+            <a href="https://shreynath.github.io/gilded-ace/">Live review <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/shreynath/PitBossEquity">Poker bot</a>
+          </div>
+          <div class="project-glyph glyph-decide" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section field-notes" id="field-notes" aria-labelledby="notes-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Field notes / unfinished edges</p>
+          <h2 id="notes-title">The investigation is part of the work.</h2>
+        </div>
+      </div>
+      <a class="note-card" href="https://github.com/shreynath/su26-ai301-contribution">
+        <div class="note-index">FN–7196</div>
+        <div>
+          <p class="note-kicker">Open-source debugging / Daft / Rust + Python</p>
+          <h3>Why one UDF error disappeared behind another</h3>
+          <p>Tracing a masked list-return UDF exception to result assembly, choosing the propagation-order fix, and verifying the behavior across scalar and container types.</p>
+        </div>
+        <span class="note-arrow" aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="section index-section" id="index" aria-labelledby="index-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Repository index / nothing hidden</p>
+          <h2 id="index-title">Every public route.</h2>
+        </div>
+        <a class="text-link" href="https://github.com/shreynath?tab=repositories">GitHub repository view <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="index-table" role="table" aria-label="All public repositories">
+        <div class="index-row index-head" role="row">
+          <span role="columnheader">System</span><span role="columnheader">Mode</span><span role="columnheader">Primary material</span><span role="columnheader">Route</span>
+        </div>
+        <a class="index-row" role="row" href="https://github.com/shreynath/YaraDec"><span role="cell">YaraDec</span><span role="cell">Security research</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/JARVIS2"><span role="cell">JARVIS 2.0</span><span role="cell">Engineering intelligence</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/mydesk"><span role="cell">MyDesk</span><span role="cell">Desktop engineering</span><span role="cell">C++</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/ultron"><span role="cell">Ultron Voice</span><span role="cell">Local cognitive agent</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/TamuDatathonF26"><span role="cell">Pit Boss</span><span role="cell">Multi-track datathon</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/PitBossEquity"><span role="cell">PitBossEquity</span><span role="cell">Short-deck poker bot</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/gilded-ace"><span role="cell">Gilded Ace</span><span role="cell">Evidence dashboard</span><span role="cell">HTML</span><span role="cell">Open ↗</span></a>
+        <a class="index-row" role="row" href="https://github.com/shreynath/su26-ai301-contribution"><span role="cell">Daft contribution log</span><span role="cell">Open source</span><span role="cell">Rust / Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row index-muted" role="row" href="https://github.com/shreynath/Tamu-Hack-2026"><span role="cell">TAMUhack 2026</span><span role="cell">Legacy prototype</span><span role="cell">Python</span><span role="cell">Open ↗</span></a>
+        <a class="index-row index-muted" role="row" href="https://github.com/shreynath/Daft"><span role="cell">Daft fork</span><span role="cell">Contribution workspace</span><span role="cell">Rust / Python</span><span role="cell">Open ↗</span></a>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="closing-title">
+      <p class="eyebrow">Operating principle</p>
+      <h2 id="closing-title">Build the system.<br />Show the evidence.<br /><em>Label the frontier.</em></h2>
+      <a class="button button-primary" href="https://github.com/shreynath">Continue on GitHub <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <span>Shreyaan Nath / systems atlas</span>
+    <span>Source, scope, and current status live in each repository.</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+</body>
+</html>
